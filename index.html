@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>نقطة ضعفي - باك</title>
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png">
+<meta name="theme-color" content="#4f46e5">
+<style>
+:root{--bg:#eef2ff;--card:#fff;--fg:#1e1b4b;--mut:#6b7090;--ac:#4f46e5;--ac2:#0ea5a4;--line:#e0e4f5}
+body.dark{--bg:#0f1024;--card:#1b1d38;--fg:#eef0ff;--mut:#9ea3c7;--ac:#818cf8;--ac2:#2dd4bf;--line:#2d3056}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,sans-serif;line-height:1.7;min-height:100vh}
+main{max-width:520px;margin:auto;padding:16px 16px 100px}
+h2{margin:4px 0 8px;font-size:1.7rem;color:var(--ac)}
+.c{background:var(--card);border-radius:22px;padding:18px;margin-bottom:14px;box-shadow:0 6px 20px rgba(30,27,75,.08)}
+.c:has(input[type=date]){background:linear-gradient(135deg,#4f46e5,#0ea5a4);color:#fff;text-align:center}
+.c:has(input[type=date]) .big{color:#fff;font-size:4.5rem;line-height:1.2}
+.c:has(input[type=date]) .m{color:#fff}
+.c:has(input[type=date]) input{background:rgba(255,255,255,.18);color:#fff;border:0;color-scheme:dark}
+button,select,input{font:inherit;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--fg);padding:10px 12px}
+button{cursor:pointer}button:active{transform:scale(.97)}
+button.p{background:var(--ac);border-color:var(--ac);color:#fff}
+.full{display:flex;justify-content:space-between;align-items:center;width:100%;margin-top:10px;text-align:right;padding:15px 18px;font-weight:600;box-shadow:0 3px 10px rgba(30,27,75,.06)}
+.full::after{content:"‹";font-size:1.5rem;line-height:1;color:var(--ac)}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--card);padding:8px;gap:4px;box-shadow:0 -4px 16px rgba(30,27,75,.1)}
+nav button{flex:1;border:0;font-size:.85rem;padding:6px 2px}
+nav button::before{display:block;font-size:1.3rem}
+nav button:nth-child(1)::before{content:"🏠"}nav button:nth-child(2)::before{content:"🎯"}nav button:nth-child(3)::before{content:"🧮"}nav button:nth-child(4)::before{content:"📈"}
+.big{font-size:2.4rem;font-weight:800;color:var(--ac);text-align:center}
+.row{display:flex;justify-content:space-between;gap:8px;align-items:center;margin:10px 0}.row input[type=number]{width:80px}
+input[type=checkbox]{width:22px;height:22px;accent-color:var(--ac2)}
+.m{color:var(--mut);font-size:.9rem}progress{width:100%;accent-color:var(--ac2)}
+</style>
+</head>
+<body><main id="app"></main><nav id="nav"></nav>
+<script src="data.js"></script><script src="app.js"></script></body></html>
